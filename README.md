@@ -1,6 +1,3 @@
-# Project Sorcery
-JJK inspired deepwoken game.
+# RBXTS Flamework Template
 
-
-## Links
-[https://www.conventionalcommits.org/en/v1.0.0/#specification](Conventional Commits)
+A Flamework Template made for RBXTS.
